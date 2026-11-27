@@ -41,7 +41,7 @@ How each dataset is read is set out on its own page, under “How we get these n
 
 ## Who we are
 
-Numbers.sg is edited by [Jeremiah Say](https://numbers.sg/about/jeremiah-say/) and published by [Numbers Publishing Pte. Ltd.](https://numbers.sg/company/), a Singapore company. It is independent: not part of, or paid by, the Singapore Government, any agency or any bank, and no one pays for a number or a place on a page.
+Numbers.sg is edited by [Jeremiah Say](https://numbers.sg/about/jeremiah-say/) and published by [Numbers Publishing Pte. Ltd.](https://numbers.sg/company/), a Singapore company. It is independent: none of it is part of, endorsed by or paid by the Singapore Government or any of its agencies, it is not part of any bank, and no one pays for a figure, a ranking or a place on a page.
 
 ## Found a wrong number?
 
