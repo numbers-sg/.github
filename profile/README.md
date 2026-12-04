@@ -28,6 +28,7 @@ curl -s https://numbers.sg/api/v1/sora      # the newest rows, with when we last
 
 - **[numbers-sg/data](https://github.com/numbers-sg/data)**: every openly licensed dataset as CSV and JSON, refreshed nightly, CC BY 4.0.
 - **[numbers-sg/examples](https://github.com/numbers-sg/examples)**: notebooks for SORA, T-bill yields and COE premiums, with charts, that run in Colab as they are.
+- **[Hugging Face](https://huggingface.co/numbers-sg)**: the same datasets as 7 Hub datasets (SORA, T-bills, Savings Bonds, COE, inflation, SGD exchange rates, income tax and CPF), ready for `load_dataset`.
 - **[Data API](https://numbers.sg/developers/)**: free, no key, JSON or CSV, change feeds and dated copies for citing.
 - **MCP server** for AI assistants: `https://numbers.sg/api/mcp` (no key, read-only).
 
